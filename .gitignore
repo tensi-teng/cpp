@@ -1,0 +1,39 @@
+
+# Compiled executables
+*.exe
+*.out
+*.app
+
+# Object and compiled files
+*.o
+*.obj
+*.a
+*.so
+*.dll
+
+# Debug files
+*.pdb
+*.ilk
+
+# Build directories
+build/
+bin/
+dist/
+
+# Code::Blocks
+*.depend
+*.layout
+*.cbp
+*.workspace
+
+# Neovim swap and backup files
+*.swp
+*.swo
+*~
+
+# VS Code
+.vscode/
+
+# Operating system files
+.DS_Store
+Thumbs.db
